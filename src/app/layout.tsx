@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "devsnb's Logs",
-  description: "A log of things I learn while coding and my thoughts.",
+  title: "devsnb's logs",
+  description: "It's me, about devsnb and my thoughts.",
 };
 
 export default function RootLayout({
